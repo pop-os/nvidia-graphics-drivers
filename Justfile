@@ -1,11 +1,11 @@
-version := '580.178.04'
+version := '580.196.11'
 
 help:
     just --list
 
 # Fetch amd64 and arm64 NVIDIA drivers and validate their checksums.
-update: clean (fetch 'x86_64' 'amd64' '5975a86ee45bffcb626f51ae33d1169b108186a2ea47ad651e72f13fa4b6d6f9') \
-    (fetch 'aarch64' 'arm64' 'ef59ec5d24850e12d6f7550ec1f7cf84db53a84ce9c63eb3ba55ef5ed0c4f049')
+update: clean (fetch 'x86_64' 'amd64' 'ffc99e852d31cc0d01d246a35374c8ff18035b4adb328ead4cd06ef878dac57e') \
+    (fetch 'aarch64' 'arm64' '3849a8b4cb73a2f27f8e318beb3f839bd0a5a5b56ac92f3dcb29329a0bc6cc04')
 
 clean:
     mkdir -p amd64 arm64
